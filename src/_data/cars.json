@@ -628,11 +628,16 @@
         ],
         "desc": "BMW Série 3 versão Advantage Efficient Dynamics, eficiente e equilibrado. Motor 320d 163cv, tração traseira. Excelente compromisso entre preço, qualidade e consumos.",
         "photos": [
-            "car-6.jpg"
+            "car-6.jpg",
+            "https:\/\/res.cloudinary.com\/elevia\/image\/upload\/v1796062048\/royal-garage\/cars\/rfftalw41zwewmx7gv2x.jpg",
+            "https:\/\/res.cloudinary.com\/elevia\/image\/upload\/v1796062055\/royal-garage\/cars\/zwrl9ubz5nfl4tlsotfc.jpg",
+            "https:\/\/res.cloudinary.com\/elevia\/image\/upload\/v1796062062\/royal-garage\/cars\/v3cr1zawlq8djbknbkea.jpg",
+            "https:\/\/res.cloudinary.com\/elevia\/image\/upload\/v1796062068\/royal-garage\/cars\/icrdnyjjhb4h6nw9sdhg.jpg",
+            "https:\/\/res.cloudinary.com\/elevia\/image\/upload\/v1796062075\/royal-garage\/cars\/j86jr7ulx8kxsaqc9yqo.jpg"
         ],
         "status": "available",
         "featured": false,
         "createdAt": "2026-05-06",
-        "updatedAt": "2026-09-24"
+        "updatedAt": "2026-11-30"
     }
 ]
