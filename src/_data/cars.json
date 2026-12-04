@@ -159,7 +159,7 @@
         "km": 99000,
         "comb": "Diesel",
         "caixa": "Automática",
-        "preco": 35990,
+        "preco": 32490,
         "cc": 1999,
         "cv": 240,
         "tracao": "4x4",
@@ -222,7 +222,8 @@
         "slug": "land-rover-range-rover-velar",
         "status": "available",
         "featured": false,
-        "createdAt": "2026-09-24"
+        "createdAt": "2026-09-24",
+        "updatedAt": "2026-12-04"
     },
     {
         "extras": [
