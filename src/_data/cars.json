@@ -221,7 +221,7 @@
         "id": "land-rover-range-rover-velar-6ab55e46b30d7",
         "slug": "land-rover-range-rover-velar",
         "status": "available",
-        "featured": false,
+        "featured": true,
         "createdAt": "2026-09-24",
         "updatedAt": "2026-12-04"
     },
@@ -330,7 +330,7 @@
         "id": "bmw-serie-3-6ab55b0651409",
         "slug": "bmw-serie-3",
         "status": "available",
-        "featured": true,
+        "featured": false,
         "createdAt": "2026-09-24"
     },
     {
